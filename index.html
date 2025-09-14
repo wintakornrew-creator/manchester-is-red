@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าหลัก - หมอเด็ก</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet">
+    <style type="text/css">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #eeeeee;
+            overflow-y: auto;
+        }
+
+        .navbar {
+            background-color: #003366;
+            padding: 10px 15px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .navdiv {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo a {
+            font-size: 35px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        li {
+            list-style: none;
+            display: inline-block;
+        }
+
+        li a {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+            margin-right: 25px;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        li a:hover {
+            transform: scale(1.03);
+            color: #ffffff;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-top: 80px; /* เว้นให้ navbar ไม่ทับ */
+            padding: 20px;
+            display: flex;
+            justify-content: space-between; /* กล่องซ้าย - รูปขวา */
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        /* Container cards 2x2 */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 220px);
+            grid-template-rows: repeat(2, 220px);
+            gap: 20px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 20px;
+            cursor: pointer;
+            color: #333;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+            color: #2b7a78;
+        }
+
+        /* Image */
+        .image-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            max-height: 460px; /* สูงพอดีกับกล่อง */
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            object-fit: cover;
+        }
+        /* Section ความรู้ */
+        .knowledge {
+            margin: 50px 20px;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .knowledge h2 {
+            color: #003366;
+            margin-bottom: 15px;
+        }
+
+        .knowledge p {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #003366;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo"><a href="homepage.html">หมอเด็ก</a></div>
+            <ul>
+                <li><a href="child.html">เด็กเล็ก</a></li>
+                <li><a href="young.html">วัยรุ่น</a></li>
+                <li><a href="adult.html">ผู้ใหญ่</a></li>
+                <li><a href="oldage.html">ผู้สูงอายุ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- กล่อง 2x2 -->
+        <div class="container">
+            <a href="virus.html" class="card">
+                <div class="icon">🦠</div>
+                <p>โรคที่พบบ่อยช่วงนี้</p>
+            </a>
+
+            <a href="firstaid.html" class="card">
+                <div class="icon">🩹</div>
+                <p>การปฐมพยาบาลเบื้องต้น</p>
+            </a>
+
+            <a href="medicine.html" class="card">
+                <div class="icon">💊</div>
+                <p>ยาสามัญประจำบ้าน</p>
+            </a>
+
+            <a href="emegency.html" class="card">
+                <div class="icon">📞</div>
+                <p>เบอร์ฉุกเฉิน</p>
+            </a>
+        </div>
+
+        <!-- รูปอยู่ข้างกล่อง -->
+        <div class="image-container">
+            <img src="image/fever2.jpg" alt="เด็กไม่สบาย">
+        </div>
+    </div>
+    <section class="knowledge">
+        <h2>ความรู้เกี่ยวกับโรคในเด็ก</h2>
+        <p>เด็กเล็กมีความเสี่ยงต่อการติดเชื้อได้ง่าย เช่น โรคหวัด ไข้หวัดใหญ่ และโรคมือ เท้า ปาก เนื่องจากภูมิคุ้มกันยังไม่แข็งแรงเต็มที่</p>
+        <p>ผู้ปกครองควรใส่ใจเรื่องการฉีดวัคซีน การล้างมือบ่อยๆ และการรับประทานอาหารที่สะอาดและมีประโยชน์ เพื่อป้องกันการเกิดโรค</p>
+        <p>หากเด็กมีอาการผิดปกติ เช่น ไข้สูง หายใจลำบาก ควรรีบพาไปพบแพทย์โดยเร็ว</p>
+    </section>
+    <footer class="footer">
+        <p>© 2025 หมอเด็ก - ข้อมูลโรคเพื่อสุขภาพเด็ก</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+

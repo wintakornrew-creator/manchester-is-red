@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โรคไมเกรน - หมอเด็ก</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet">
+    <style type="text/css">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #eeeeee;
+            overflow-y: auto;
+            padding-top: 80px
+        }
+
+        .navbar {
+            background-color: #003366;
+            padding: 10px 15px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .navdiv {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo a {
+            font-size: 35px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        li {
+            list-style: none;
+            display: inline-block;
+        }
+
+        li a {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+            margin-right: 25px;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        li a:hover {
+            transform: scale(1.03);
+            color: #ffffff;
+        }
+        .container {
+      display: flex;
+      gap: 20px;
+      max-width: 1400px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .box {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      min-height: 450px;
+      flex: 1;
+    
+    }
+
+    .left-box img {
+      width: 100%;
+      border-radius: 12px;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .right-box h2 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .right-box p {
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section h3 {
+      margin: 10px 0;
+      color: #2c3e50;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo"><a href="index.html">หมอเด็ก</a></div>
+            <ul>
+                <li><a href="child.html">เด็กเล็ก</a></li>
+                <li><a href="young.html">วัยรุ่น</a></li>
+                <li><a href="adult.html">ผู้ใหญ่</a></li>
+                <li><a href="oldage.html">ผู้สูงอายุ</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Content -->
+  <div class="container">
+    <!-- กล่องซ้าย -->
+    <div class="box left-box">
+      <img src="headache-migrain.jpg">
+    </div>
+
+    <!-- กล่องขวา -->
+    <div class="box right-box">
+      <h2>โรคไมเกรน</h2>
+      <div class="section">
+        <h3>คืออะไร?</h3>
+        <p>คือ เกิดจากความผิดปกติชั่วคราวของระดับสารเคมีในสมอง ทำให้ก้านสมองถูกกระตุ้น หลอดเลือดในเยื่อหุ้มสมองมีการบีบและคลายตัวมากกว่าปกติ เกิดอาการปวดหัวตุ๊บ ๆ หรือมีอาการคลื่นไส้อาเจียน แพ้แสง จากก้านสมองที่ถูกกระตุ้น</p>
+      </div>
+
+      <div class="section">
+        <h3>อาการ</h3>
+        <p>- ปวดหัวตุ๊บ ๆ บริเวณขมับ อาจปวดร้าวมาที่กระบอกตาหรือท้ายทอย<br>
+           - มีอาการคลื่นไส้อาเจียน<br>
+           - มีอาการแพ้แสงแพ้เสียง<br>
+           - ปวดหัวเป็นครั้งคราว บางครั้งก็สัมพันธ์กับรอบเดือน<br>
+           - บางครั้งมีอาการมองเห็นผิดปกตินำ หรือที่เรียกว่า อาการออร่า(migraine aura) ผู้ป่วยจะเห็นเป็นแสงไฟสีขาว ๆ มีขอบหยึกหยัก เป็นอาการเตือนนำมาก่อนที่จะเริ่มมีอาการปวดหัว
+        </p>
+      </div>
+    <div class="section">
+        <h3>ปฐมพยาบาล</h3>
+        <p>- การให้ยาเพื่อบรรเทาอาการปวด<br>
+           - การให้ยาเพื่อป้องกันอาการของโรค<br>
+           - พักผ่อนให้เพียงพอ<br>
+           - ออกกำลังกายสม่ำเสมอ<br>
+           - สามารถพบแพทย์เพื่อรักษาไมเกรนด้วยยาต้านสาร CGRP
+        </p>
+    </div>
+  </div>
+</body>
+</html>

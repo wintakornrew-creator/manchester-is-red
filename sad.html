@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โรคซึมเศร้า - หมอเด็ก</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet">
+    <style type="text/css">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #eeeeee;
+            overflow-y: auto;
+            padding-top: 80px
+        }
+
+        .navbar {
+            background-color: #003366;
+            padding: 10px 15px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .navdiv {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo a {
+            font-size: 35px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        li {
+            list-style: none;
+            display: inline-block;
+        }
+
+        li a {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+            margin-right: 25px;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        li a:hover {
+            transform: scale(1.03);
+            color: #ffffff;
+        }
+        .container {
+      display: flex;
+      gap: 20px;
+      max-width: 1400px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .box {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      min-height: 450px;
+      flex: 1;
+    
+    }
+
+    .left-box img {
+      width: 100%;
+      border-radius: 12px;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .right-box h2 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .right-box p {
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section h3 {
+      margin: 10px 0;
+      color: #2c3e50;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo"><a href="index.html">หมอเด็ก</a></div>
+            <ul>
+                <li><a href="child.html">เด็กเล็ก</a></li>
+                <li><a href="young.html">วัยรุ่น</a></li>
+                <li><a href="adult.html">ผู้ใหญ่</a></li>
+                <li><a href="oldage.html">ผู้สูงอายุ</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Content -->
+  <div class="container">
+    <!-- กล่องซ้าย -->
+    <div class="box left-box">
+      <img src="sad.jpg">
+    </div>
+
+    <!-- กล่องขวา -->
+    <div class="box right-box">
+      <h2>โรคซึมเศร้า</h2>
+      <div class="section">
+        <h3>คืออะไร?</h3>
+        <p>เป็นอาการผิดปกติของอารมณ์ ซึ่งส่งผลกระทบต่อผู้ป่วยทั้งด้านความคิด ความรู้สึก และพฤติกรรม โรคซึมเศร้าเป็นภาวะอารมณ์เศร้าหมองที่เกิดขึ้นอย่างต่อเนื่อง ความรู้สึกเฉยชา ไม่สนใจสิ่งต่าง ๆ ส่งผลต่อความสามารถในการทำงานในแต่ละวัน ซึ่งก่อให้เกิดอาการทางจิตได้มากมาย</p>
+      </div>
+
+      <div class="section">
+        <h3>อาการ</h3>
+        <p>- รู้สึกเศร้า ว่างเปล่า อยากร้องไห้ สิ้นหวัง<br>
+           - รู้สึกโกรธ หงุดหงิด รำคาญเรื่องเล็กน้อย<br>
+           - หมดความสนใจ หรือรู้สึกไม่สนุกกับกิจกรรมส่วนใหญ่หรือกิจกรรมทั้งหมดในชีวิตประจำวัน<br>
+           - เหนื่อยล้า ไม่มีความกระตือรือร้นที่จะทำเรื่องเล็ก ๆ น้อย ๆ<br>
+           - อ่อนเพลีย<br>
+           - รู้สึกวิตกกังวล กระสับกระส่าย ประหม่า
+        </p>
+      </div>
+    <div class="section">
+        <h3>การป้องกัน</h3>
+        <p>- ควบคุมอารมณ์ความเครียด ยืดหยุ่น รักและนับถือตนเอง<br>
+           - พูดคุยกับครอบครัวหรือเพื่อน โดยเฉพาะในช่วงเวลายากลำบาก เพื่อระบายความรู้สึก<br>
+           - เมื่อเริ่มรู้สึกซึมเศร้า ควรเข้ารับการตรวจวินิจฉัยเพื่อป้องกันไม่ให้อาการแย่ลง<br>
+           - ควรเข้ารับการรักษาอย่างสม่ำเสมอระยะยาว เพื่อป้องกันไม่ให้ภาวะซึมเศร้าเกิดซ้ำ<br>
+           - เมื่อรู้สึกว่ามีภาวะซึมเศร้าควรรีบพบแพทย์โดยทันที หรือคุยกับครอบครัว เพื่อน หรือคนใกล้ชิดที่ไว้วางใจ
+        </p>
+    </div>
+  </div>
+</body>
+</html>
